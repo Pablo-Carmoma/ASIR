@@ -1,0 +1,86 @@
+/* Estilos básicos de CanoeSport */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f5f8;
+    color: #222;
+    margin: 0;
+}
+
+header {
+    background-color: #123b5d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav {
+    background-color: #087eaa;
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    background-color: white;
+    max-width: 800px;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 5px;
+}
+
+h2 {
+    color: #123b5d;
+}
+
+form label {
+    display: block;
+    margin-top: 12px;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+.opcion {
+    display: inline-block;
+    margin-right: 12px;
+}
+
+button {
+    background-color: #087eaa;
+    color: white;
+    border: 0;
+    padding: 9px 16px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+button.secundario {
+    background-color: #666;
+}
+
+footer {
+    background-color: #123b5d;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
